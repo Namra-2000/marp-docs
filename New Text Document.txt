@@ -1,0 +1,122 @@
+---
+marp: true
+title: Product Documentation Presentation
+theme: custom
+paginate: true
+_paginate: true
+class: lead
+---
+
+<!-- Custom Theme -->
+<style>
+section {
+  font-family: "Segoe UI", sans-serif;
+}
+
+h1 {
+  color: #0A66C2;
+}
+
+footer {
+  font-size: 12px;
+  text-align: right;
+  color: #666;
+}
+
+:root {
+  --bg-color: #f5f7fa;
+  --accent-color: #0A66C2;
+}
+</style>
+
+<!-- Custom Theme Definition -->
+<style>
+@theme custom {
+  background: var(--bg-color);
+  color: #222;
+  header: "Product Docs";
+  footer: "Documentation | Page: $pagination";
+}
+</style>
+
+
+# **Product Documentation**
+### Created by Namra  
+📧 23f2000313@ds.study.iitm.ac.in
+
+---
+
+# **Purpose of This Documentation**
+
+- Maintainable in version control  
+- Convertible to PDF, PPTX, HTML  
+- Uses Marp for standardization  
+- Follows internal documentation guidelines  
+
+---
+
+<!-- Background Image Slide -->
+<!-- Replace the URL with an image from your repo later -->
+![bg](https://images.unsplash.com/photo-1518770660439-4636190af475)
+
+# **Architecture Overview**
+
+System documentation often includes:
+
+- High-level components  
+- Data flow diagrams  
+- API layers  
+- Storage systems  
+
+---
+
+# **Algorithmic Complexity**
+
+We may document time complexity using KaTeX math:
+
+### Example:
+
+Polynomial time algorithm:
+
+\[
+T(n) = O(n^2)
+\]
+
+Divide-and-conquer recurrence:
+
+\[
+T(n) = 2T\left(\frac{n}{2}\right) + n
+\]
+
+Which resolves to:
+
+\[
+T(n) = O(n \log n)
+\]
+
+---
+
+# **Custom Styled Section**
+
+<div style="padding: 20px; border-left: 6px solid var(--accent-color); background: #eef4ff;">
+This block uses custom HTML+CSS inside Marp.
+
+Great for highlighting important technical notes.
+</div>
+
+---
+
+# **Version Control Best Practices**
+
+- Store documentation in repository root or `/docs`
+- Use meaningful commit messages  
+- Use GitHub Actions to auto-build PDF  
+- Tag releases with versioned documentation  
+
+---
+
+# **End of Presentation**
+
+Thank you!
+
+---
